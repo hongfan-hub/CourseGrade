@@ -18,7 +18,7 @@ std::istream& operator>>(std::istream& is, Grade& g)
 
         if(is.eof() && g.homework.size() != 0) {
             is.clear();
-            print("Done!  {}\n", g.name);
+            std::print("Done!  {}\n", g.name);
         }
     }
     if (!is) std::print("Error!\n");

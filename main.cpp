@@ -16,7 +16,7 @@ int main()
     CourseGrade courseGrade;
     try {
         read(courseGrade);
-        //computeSort(courseGrade);
+        computeSort(courseGrade);
         print(courseGrade);
     } catch (const exception& e) {
         print("error: {}\n", e.what());

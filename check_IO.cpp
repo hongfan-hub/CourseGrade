@@ -4,19 +4,16 @@
 #include <print>
 #include "Grade.h"
 #include <algorithm>
+#include "check_IO.h"
+#include "algorithm.h"
 
-using std::exception;
 using std::runtime_error;
-using std::domain_error;
-using std::invalid_argument;
 using std::ranges::stable_sort;
-using std::istream;
 using std::print;
 using std::ifstream;
 using std::string;
 using std::istringstream;
 
-extern istream& operator>>(istream& is, Grade& g);
 void read(CourseGrade& cg)
 {
     print("Reading all student grades (name midterm final homework) from a file... \n");
@@ -37,7 +34,6 @@ void read(CourseGrade& cg)
     if(ifs.eof()) print("Reading done!\n\n");  // 读取完毕则打印
 }
 
-extern double score(Grade& g);
 void computeSort(CourseGrade& cg)
 {
     print("Processing all student grades... \n");
@@ -49,7 +45,6 @@ void computeSort(CourseGrade& cg)
     });
     print("Processing done!\n\n");
 }
-
 
 void print(CourseGrade& cg)
 {
