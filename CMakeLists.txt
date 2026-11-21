@@ -21,8 +21,10 @@ target_sources(coursegrade_multi
         check_IO.cpp
         Grade.h
         check_IO.h
-        err_check.cpp
-        err_check.h
+
+
+        algorithm.cpp
+        algorithm.h
     PRIVATE FILE_SET modules TYPE CXX_MODULES BASE_DIRS ${CMAKE_CURRENT_SOURCE_DIR}
         FILES
 )
@@ -34,6 +36,7 @@ install(TARGETS coursegrade_multi
     LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 )
+
 
 
 
