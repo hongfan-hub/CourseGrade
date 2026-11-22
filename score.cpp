@@ -4,24 +4,21 @@
 #include <concepts>
 #include <algorithm>
 #include <numeric>
-#include <stdexcept>
-
 struct Grade //类型定义
 {
     std::string name;
     double midterm = 0.0;
-    double final =0.0;
+    double final = 0.0;
     std::vector<double> homework;
     double total; //总成绩，该数据成员可声明，也可不用声明
 };
-
-using CourseGrade = std::vector<Grade>; //类型别名
 
 template<typename T>
 concept Numeric = std::integral<T> || std::floating_point<T>;
 
 template <std::ranges::forward_range R>
     requires Numeric<std::ranges::range_value_t<R>>
+
 double median(R&& data)
 {
     auto temp = std::ranges::to<std::vector<double>>(data);// 创建一个临时容器temp
