@@ -19,10 +19,7 @@ target_sources(coursegrade_multi
         main.cpp
         Grade.cpp
         check_IO.cpp
-        Grade.h
-        check_IO.h
         algorithm.cpp
-        algorithm.h
     PRIVATE FILE_SET modules TYPE CXX_MODULES BASE_DIRS ${CMAKE_CURRENT_SOURCE_DIR}
         FILES
 )

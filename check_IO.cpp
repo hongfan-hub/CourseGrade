@@ -1,11 +1,23 @@
 #include <fstream>
 #include <sstream>
 #include <string>
+#include <vector>
 #include <print>
-#include "Grade.h"
 #include <algorithm>
-#include "check_IO.h"
-#include "algorithm.h"
+
+struct Grade //类型定义
+{
+    std::string name;
+    double midterm = 0.0;
+    double final =0.0;
+    std::vector<double> homework;
+    double total; //总成绩，该数据成员可声明，也可不用声明
+};
+
+using CourseGrade = std::vector<Grade>; //类型别名
+
+std::istream& operator>>(std::istream& is, Grade& g); //定义在Grade.cpp
+double score(Grade& g);                               //定义在algorithm.cpp
 
 using std::runtime_error;
 using std::ranges::stable_sort;
