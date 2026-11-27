@@ -1,27 +1,10 @@
+// 顶层协调：读取成绩、计算排序、输出结果。
 #include <exception>
-using std::exception;
-
 #include <print>
-using std::println;
 
-#include <string>
-using std::string;
-
-#include <vector>
-using std::vector;
-
-struct Grade
-{
-    string name;
-    double midterm = 0.0;
-    double final = 0.0;
-    vector<double> homework;
-    double total = 0.0;
-};
-
-using CourseGrade = std::vector<Grade>; //Grade类型别名
-
-
+#include "input.h"
+#include "process.h"
+#include "output.h"
 
 int main()
 {
@@ -29,15 +12,13 @@ int main()
 
     try {
         read(courseGrade);
-        computerSort(courseGrade);
+        computeSort(courseGrade);
         print(courseGrade);
-
-    } catch (const exception& e) {
-        println("error: {}", e.what());
+    } catch (const std::exception& e) {
+        std::print("error: {}\n", e.what());
     } catch (...) {
-        println("Other error!");
+        std::print("Other error!\n");
     }
-
 
     return 0;
 }
