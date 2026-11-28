@@ -1,7 +1,7 @@
 // 输出课程信息和每个学生的总成绩。
-#include "output.h"
+module cg.output;
 
-#include <print>
+import std;
 
 void print(const CourseGrade& courseGrade)
 {

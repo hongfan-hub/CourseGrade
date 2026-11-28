@@ -1,10 +1,10 @@
 // 顶层协调：读取成绩、计算排序、输出结果。
-#include <exception>
-#include <print>
 
-#include "input.h"
-#include "process.h"
-#include "output.h"
+import std;
+import cg.input;
+import cg.process;
+import cg.output;
+import cg;
 
 int main()
 {

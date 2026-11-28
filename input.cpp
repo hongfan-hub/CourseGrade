@@ -1,12 +1,6 @@
-// 读取所有学生成绩，其中 operator>> 负责读取一个学生的一行数据。
-#include "input.h"
+module cg.input;
 
-#include <fstream>
-#include <print>
-#include <sstream>
-#include <stdexcept>
-#include <string>
-#include <string_view>
+import std;
 
 namespace {
 constexpr std::string_view DATA_FILE_PATH = "../../coursegrade.dat";

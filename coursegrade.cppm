@@ -1,11 +1,9 @@
-// CourseGrade 数据模块接口：Grade 与 CourseGrade。
-#pragma once
+export module cg;
 
-#include <string>
-#include <vector>
+import std;
 
 // 一个学生的成绩数据
-struct Grade
+export struct Grade
 {
     std::string name;              // 姓名
     double midterm = 0.0;          // 期中成绩
@@ -15,4 +13,4 @@ struct Grade
 };
 
 // 一门课程所有学生的成绩
-using CourseGrade = std::vector<Grade>;
+export using CourseGrade = std::vector<Grade>;

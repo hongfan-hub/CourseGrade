@@ -1,13 +1,7 @@
 // 计算最终成绩并排序，其中 median 求家庭作业成绩的中值。
-#include "process.h"
+module cg.process;
 
-#include <algorithm>
-#include <iterator>
-#include <numeric>
-#include <print>
-#include <span>
-#include <stdexcept>
-#include <vector>
+import std;
 
 namespace {
 // 第四层分解：求中值；只在 process.cpp 内使用
