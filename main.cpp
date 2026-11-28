@@ -4,25 +4,16 @@
  *Author=renjunjie
  * @date 2026-11-21
  */
-#include <exception>
-#include <string>
-#include <vector>
-#include <print>
-using std::exception;
-using std::print;
-using std::vector;
-struct Grade //类型定义
-{
-    std::string name;
-    double midterm = 0.0;
-    double final =0.0;
-    std::vector<double> homework;
-    double total; //总成绩，该数据成员可声明，也可不用声明
-};
-using CourseGrade = std::vector<Grade>; //类型别名
-void read(CourseGrade& cg);
-void computeSort(CourseGrade& cg);
-void print(CourseGrade& cg);
+import cg;
+import cg.input;
+import cg.sort;
+import cg.output;
+import std;
+
+// using CourseGrade = std::vector<Grade>; //类型别名
+// void read(CourseGrade& cg);
+// void computeSort(CourseGrade& cg);
+// void print(CourseGrade& cg);
 
 int main()
 {
@@ -31,10 +22,10 @@ int main()
         read(courseGrade);
         computeSort(courseGrade);
         print(courseGrade);
-    } catch (const exception& e) {
-        print("error: {}\n", e.what());
+    } catch (const std::exception& e) {
+        std::print("error: {}\n", e.what());
     } catch (...) {
-        print("Other error!\n");
+        std::print("Other error!\n");
     }
     return 0;
 }

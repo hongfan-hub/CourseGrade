@@ -17,13 +17,17 @@ target_compile_features(coursegrade_multi PRIVATE cxx_std_23)
 target_sources(coursegrade_multi
     PRIVATE
         main.cpp
-        grade.cpp
         sort.cpp
         input.cpp
         output.cpp
         score.cpp
     PRIVATE FILE_SET modules TYPE CXX_MODULES BASE_DIRS ${CMAKE_CURRENT_SOURCE_DIR}
         FILES
+        coursegrade.cppm
+        input.cppm
+        output.cppm
+        sort.cppm
+        score.cppm
 )
 
 # Deployment settings

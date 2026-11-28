@@ -1,25 +1,6 @@
-#include <string>
-#include <vector>
-#include <ranges>
-#include <concepts>
-#include <algorithm>
-#include <numeric>
-struct Grade //类型定义
-{
-    std::string name;
-    double midterm = 0.0;
-    double final = 0.0;
-    std::vector<double> homework;
-    double total; //总成绩，该数据成员可声明，也可不用声明
-};
+module cg.score;
 
-template<typename T>
-concept Numeric = std::integral<T> || std::floating_point<T>;
-
-template <std::ranges::forward_range R>
-    requires Numeric<std::ranges::range_value_t<R>>
-
-double median(R&& data)
+double median(std::vector<double> data)
 {
     auto temp = std::ranges::to<std::vector<double>>(data);// 创建一个临时容器temp
 
